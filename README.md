@@ -1,2 +1,11 @@
-# dr-alex-evangelista-implantes-andradina-b6b0e4
-Dentista em  — site oficial
+# Dr. Alex Evangelista Implantes Andradina
+
+Site gerado com dados publicos do Google Maps. Layout: Clínica.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
